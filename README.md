@@ -20,6 +20,3 @@ JavaScript, Manifest V3, Playwright
 
 **Order Check**: reads a client's order email into 12 fields and flags anything missing or ambiguous instead of guessing. Built for the Brampton AI Innovator Challenge. The code is private; I can walk through it on request.
 Python, FastAPI, SQLite, Docker
-
-**[Motion-triggered traffic light](https://github.com/Krishnabasyal23/asnpi)**: three POSIX threads sharing sensor state on a Raspberry Pi.
-C, GPIO
